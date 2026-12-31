@@ -3,8 +3,8 @@
 تطبيق موبايل احترافي متكامل باللغة العربية (**RTL**) لإنشاء وتخطيط وتصميم الخرائط الهندسية للمباني مع دعم الذكاء الاصطناعي، المعاينة ثلاثية الأبعاد، الرسم الحر، حصر الكميات والتكلفة، والتصدير الهندسي.
 
 ## روابط التحميل والتشغيل المباشر
-- **تحميل تطبيق أندرويد (APK)**: [memari-ai.apk](https://github.com/ahgaabel1-ops/memari-ai/releases/download/v1.0.0/memari-ai.apk) *(يعمل بدون إنترنت 100% — Android 7+)*
-- **تحميل حزمة الويب (ZIP)**: [memari-ai-package.zip](https://github.com/ahgaabel1-ops/memari-ai/releases/download/v1.0.0/memari-ai-package.zip)
+- **تحميل مباشر لتطبيق أندرويد (APK — 205 KB)**: [memari-ai.apk](https://github.com/ahgaabel1-ops/memari-ai/raw/main/downloads/memari-ai.apk) *(يعمل بدون إنترنت 100% — Android 7.0+، موقّع v2/v3)*
+- **تحميل مباشر لحزمة الويب (ZIP — 48.5 KB)**: [memari-ai-package.zip](https://github.com/ahgaabel1-ops/memari-ai/raw/main/downloads/memari-ai-package.zip)
 - **التشغيل المباشر في المتصفح (GitHub Pages)**: [https://ahgaabel1-ops.github.io/memari-ai/](https://ahgaabel1-ops.github.io/memari-ai/)
 
 ## المميزات الرئيسية
@@ -12,4 +12,4 @@
 - **مجسم 3D تفاعلي**: 3 أنماط (واقعي / أزرق هندسي / هيكلي)، مقطع علوي (Cutaway)، زاوية الشمس، ارتفاع السقف، وتدوير باللمس.
 - **مساعد الذكاء الاصطناعي (AI Studio)**: توليد مخططات كاملة من وصف عربي، بدائل معمارية، تدقيق هندسي تلقائي مع إصلاح فوري، ومهندس دردشة ينفّذ أوامر مباشرة على المخطط.
 - **حصر الكميات والتكلفة (BOQ)**: خرسانة، حديد، طوب، محارة، سيراميك، دهانات، كهرباء وسباكة مع 5 عملات و4 مستويات تشطيب.
-- **التصدير الهندسي**: AutoCAD DXF، PNG عالي الدقة مع الخرطوشة، SVG، JSON، CSV (Excel)، وطباعة/PDF.
+- **التصدير الهندسي**: AutoCAD DXF، PNG عالي الدقة مع الخرطوشة، SVG، JSON، CSV (Excel)، وطباعة/PDF مباشرة إلى مجلد `Downloads/MemariAI/`.
